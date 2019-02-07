@@ -9,7 +9,7 @@ It is subject to change during the implementation phase.
 * External
 * Season
 
-# Attributes
+# Columns
 
 ## Applications
 * `application_id` : integer, primary key, unique, mandatory
