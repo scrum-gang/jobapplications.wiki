@@ -33,5 +33,4 @@ It is subject to change during the implementation phase.
 * `job_title`: String
 
 ## Season
-* `unique_id` : primary key
-* `name`: String, unique, mandatory
+* `name`: String, unique, primary key
