@@ -9,38 +9,51 @@ The API can be found here: https://scrum-gang-job-applications.herokuapp.com/
 
 # Applications
 ## View
-###`GET` to `/applications/user/<user_id>`
+### `GET` to `/applications/user`
 Returns applications by `USER ID`
 #### Sample Response
 ```
+[
+    {
+        "application_id": 71,
+        "company": "345",
+        "date": "2019-03-21 11:58:47.526299",
+        "date_posted": "",
+        "deadline": "",
+        "is_inhouse_posting": false,
+        "position": "345",
+        "resume": "",
+        "status": "asdasdasd",
+        "url": "345",
+        "user_id": "potato"
+    }
+]
 ```
 
-### `GET` to `/applications/user/<user_id>/<application_type>`
+### `GET` to `/applications/user/<application_type>`
 Returns applications by `USER ID` and `APPLICATION TYPE` ("internal" or "external")
 #### Sample Response
-```
-```
+Same as the previous, just queried differently!
 
 ### `GET` to `/applications/job/<job_id>`
 Returns applications by `JOB ID`
 #### Sample Response
-```
-```
+Same as the previous, just queried differently!
+
 ### `GET` to `/applications/<application_id>`
 Returns applications by `APPLICATION ID`
 #### Sample Response
-```
-```
+Same as the previous, just queried differently!
 
 # Inhouse Applications
 ## Apply
 ### `POST` to `/apply/internal/`:
 #### Body
-- `user_id`: ID of the user applying
 - `job_id`: ID of the job the user is applying to
 - `resume`: Handy tool for applying to jobs
 #### Sample Response
 ```
+
 ```
 ## Update
 ### `PUT` to `/update-status/internal`:
@@ -49,6 +62,7 @@ Returns applications by `APPLICATION ID`
 - `new_status`: New status of the job application
 #### Sample Response
 ```
+
 ```
 ## Withdraw
 ## `DELETE` to `/withdraw/internal`:
@@ -56,6 +70,7 @@ Returns applications by `APPLICATION ID`
 - `id`: Job application ID
 ### Sample Response
 ```
+
 ```
 
 # External Applications
@@ -68,7 +83,6 @@ Returns applications by `APPLICATION ID`
 - `resume`: Handy tool for applying to jobs
 - `date_posted`: When the application was posted
 - `deadline`: Deadline to apply for the job
-- `user_id`: ID of the user applying
 
 #### Sample Response
 ```
@@ -121,7 +135,6 @@ Returns applications by `APPLICATION ID`
 #### Body
 - `application_id`: ID of the application to which the question maps to
 - `question`: Interview question
-- `auth`: Authentication token
 #### Sample Response
 ```
 ```
