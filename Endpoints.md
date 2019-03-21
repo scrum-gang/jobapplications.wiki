@@ -32,7 +32,8 @@ The API can be found here: https://scrum-gang-job-applications.herokuapp.com/
 
 # External Applications
 ## Apply
-`POST` to `/apply/external`:
+### `POST` to `/apply/external`
+#### Body
 - `url`: URL of the external posting
 - `position`: Job position of the external posting
 - `company`: Company where job takes place
@@ -41,14 +42,50 @@ The API can be found here: https://scrum-gang-job-applications.herokuapp.com/
 - `deadline`: Deadline to apply for the job
 - `user_id`: ID of the user applying
 
+#### Sample Response
+```
+[
+    {
+        "date": "2019-03-21 11:58:47.526299",
+        "id": 71,
+        "is_inhouse_posting": false,
+        "resume": "",
+        "status": "Applied",
+        "user_id": "potato"
+    }
+]
+```
+
 ## Update
-`PUT` to `update-status/external`:
+### `PUT` to `update-status/external`
+#### Body
 - `id`: Job application ID
 - `new_status`: New status of the job application
+#### Sample Response
+```
+[
+    {
+        "date": "2019-03-21 11:58:47.526299",
+        "id": 71,
+        "is_inhouse_posting": false,
+        "resume": "",
+        "status": "asdasdasd",
+        "user_id": "potato"
+    }
+]
+```
 
 ## Withdraw
-`DELETE` to `/withdraw/external`:
+### `DELETE` to `/withdraw/external`
+#### Body
 - `id`: Job application ID
+
+#### Sample Response
+```
+{
+    "status": "success"
+}
+```
 
 # Interview Questions
 ## Create
