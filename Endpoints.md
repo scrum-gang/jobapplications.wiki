@@ -52,8 +52,18 @@ Same as the previous, just queried differently!
 - `job_id`: ID of the job the user is applying to
 - `resume`: Handy tool for applying to jobs
 #### Sample Response
+This returns all applications, regardless of internal or external.
 ```
-
+[
+    {
+        "date": "2019-03-21 13:06:54.830240",
+        "id": 73,
+        "is_inhouse_posting": true,
+        "resume": "asd",
+        "status": "Applied",
+        "user_id": "potato"
+    }
+]
 ```
 ## Update
 ### `PUT` to `/update-status/internal`:
@@ -62,7 +72,16 @@ Same as the previous, just queried differently!
 - `new_status`: New status of the job application
 #### Sample Response
 ```
-
+[
+    {
+        "date": "2019-03-21 13:06:54.830240",
+        "id": 73,
+        "is_inhouse_posting": true,
+        "resume": "asd",
+        "status": "Got the job boii",
+        "user_id": "potato"
+    }
+]
 ```
 ## Withdraw
 ## `DELETE` to `/withdraw/internal`:
@@ -70,7 +89,9 @@ Same as the previous, just queried differently!
 - `id`: Job application ID
 ### Sample Response
 ```
-
+{
+    "status": "success"
+}
 ```
 
 # External Applications
