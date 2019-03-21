@@ -1,4 +1,4 @@
-# General comments
+# General
 
 ## Deployment
 The API can be found here: https://scrum-gang-job-applications.herokuapp.com/
