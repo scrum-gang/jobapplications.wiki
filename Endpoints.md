@@ -1,7 +1,11 @@
 # General comments
 
+## Deployment
 The API can be found here: https://scrum-gang-job-applications.herokuapp.com/
-Be sure to set `content-type: application/json` and make JSON request bodies!
+
+## Headers
+- `Content-Type`: `application/json`
+- `Authorization`: `<auth_token>`
 
 # Applications
 ## View
