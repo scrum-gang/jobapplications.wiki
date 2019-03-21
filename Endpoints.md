@@ -156,8 +156,17 @@ This returns all applications, regardless of internal or external.
 #### Body
 - `application_id`: ID of the application to which the question maps to
 - `question`: Interview question
+- `title`: Title for the question
 #### Sample Response
 ```
+[
+    {
+        "application_id": 71,
+        "id": 17,
+        "question": "asdasd",
+        "title": "asdasd"
+    }
+]
 ```
 ## Update
 ### `PUT` to `/update/question`:
@@ -166,12 +175,23 @@ This returns all applications, regardless of internal or external.
 - `new_question`: New question for that interview
 #### Sample Response
 ```
+{
+    "application_id": 71,
+    "id": 17,
+    "question": "bobbobobo",
+    "title": "asdasd"
+}
 ```
 ## View
 ### `GET` to `/interview/question/<application_id>`
-#### Body
-```
-```
 #### Sample Response
 ```
+[
+    {
+        "application_id": 71,
+        "id": 17,
+        "question": "bobbobobo",
+        "title": "asdasd"
+    }
+]
 ```
