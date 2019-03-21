@@ -9,26 +9,54 @@ The API can be found here: https://scrum-gang-job-applications.herokuapp.com/
 
 # Applications
 ## View
-- `GET` to `/applications/user/<user_id>` to view by `USER ID`
-- `GET` to `/applications/user/<user_id>/<application_type>` to view by `USER ID` and `APPLICATION TYPE` ("internal" or "external")
-- `GET` to `/applications/job/<job_id>` to view by `JOB ID`
-- `GET` to `/applications/<application_id>` to view by `APPLICATION ID`
+###`GET` to `/applications/user/<user_id>`
+Returns applications by `USER ID`
+#### Sample Response
+```
+```
+
+### `GET` to `/applications/user/<user_id>/<application_type>`
+Returns applications by `USER ID` and `APPLICATION TYPE` ("internal" or "external")
+#### Sample Response
+```
+```
+
+### `GET` to `/applications/job/<job_id>`
+Returns applications by `JOB ID`
+#### Sample Response
+```
+```
+### `GET` to `/applications/<application_id>`
+Returns applications by `APPLICATION ID`
+#### Sample Response
+```
+```
 
 # Inhouse Applications
 ## Apply
-`POST` to `/apply/internal/`:
+### `POST` to `/apply/internal/`:
+#### Body
 - `user_id`: ID of the user applying
 - `job_id`: ID of the job the user is applying to
 - `resume`: Handy tool for applying to jobs
-
+#### Sample Response
+```
+```
 ## Update
-`PUT` to `/update-status/internal`:
+### `PUT` to `/update-status/internal`:
+#### Body
 - `id`: Job application ID
 - `new_status`: New status of the job application
-
+#### Sample Response
+```
+```
 ## Withdraw
-`DELETE` to `/withdraw/internal`:
+## `DELETE` to `/withdraw/internal`:
+### Body
 - `id`: Job application ID
+### Sample Response
+```
+```
 
 # External Applications
 ## Apply
@@ -89,15 +117,27 @@ The API can be found here: https://scrum-gang-job-applications.herokuapp.com/
 
 # Interview Questions
 ## Create
-`POST` to `/interview/question`:
+### `POST` to `/interview/question`:
+#### Body
 - `application_id`: ID of the application to which the question maps to
 - `question`: Interview question
 - `auth`: Authentication token
-
+#### Sample Response
+```
+```
 ## Update
-`PUT` to `/update/question`:
+### `PUT` to `/update/question`:
+#### Body
 - `id`: Question ID
 - `new_question`: New question for that interview
-
+#### Sample Response
+```
+```
 ## View
-`GET` to `/interview/question/<application_id>`
+### `GET` to `/interview/question/<application_id>`
+#### Body
+```
+```
+#### Sample Response
+```
+```
