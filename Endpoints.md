@@ -5,7 +5,7 @@ The API can be found here: https://scrum-gang-job-applications.herokuapp.com/
 
 ## Headers
 - `Content-Type`: `application/json`
-- `Authorization`: `<auth_token>`
+- `Authorization`: `Bearer <auth_token>`
 
 # Applications
 ## View
