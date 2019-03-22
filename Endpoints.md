@@ -46,6 +46,45 @@ Returns applications by `APPLICATION ID`
 #### Sample Response
 Same as the previous, just queried differently!
 
+## Update
+### `PUT` to `/update/status`
+Note that this call will fail if your application ID is for an `inhouse posting` unless you are a **recruiter**.
+#### Body
+- `id`: Job application ID
+- `new_status`: New status of the job application
+#### Sample Response
+```
+[
+    {
+        "comment": "",
+        "date": "2019-03-21 13:06:54.830240",
+        "id": 73,
+        "is_inhouse_posting": true,
+        "resume": "asd",
+        "status": "Got the job boii",
+        "user_id": "potato"
+    }
+]
+```
+
+### `PUT` to `/update/comment`
+#### Body
+- `id`: Job application ID
+- `new_comment`: New comment of the job application
+#### Sample Response
+```
+[
+    {
+        "comment": "hyped to solve solutions.",
+        "date": "2019-03-22 03:46:39.338004",
+        "id": 2,
+        "is_inhouse_posting": false,
+        "resume": "",
+        "status": "Applied",
+        "user_id": "5c945a7f063dbc00179b0815"
+    }
+]
+```
 # Inhouse Applications
 ## Apply
 ### `POST` to `/apply/internal/`:
@@ -64,25 +103,6 @@ This returns all applications, regardless of internal or external.
         "is_inhouse_posting": true,
         "resume": "asd",
         "status": "Applied",
-        "user_id": "potato"
-    }
-]
-```
-## Update
-### `PUT` to `/update-status/internal`:
-#### Body
-- `id`: Job application ID
-- `new_status`: New status of the job application
-#### Sample Response
-```
-[
-    {
-        "comment": "",
-        "date": "2019-03-21 13:06:54.830240",
-        "id": 73,
-        "is_inhouse_posting": true,
-        "resume": "asd",
-        "status": "Got the job boii",
         "user_id": "potato"
     }
 ]
@@ -121,26 +141,6 @@ This returns all applications, regardless of internal or external.
         "resume": "",
         "status": "Applied",
         "user_id": "5c944a1c063dbc00179b0813"
-    }
-]
-```
-
-## Update
-### `PUT` to `update-status/external`
-#### Body
-- `id`: Job application ID
-- `new_status`: New status of the job application
-#### Sample Response
-```
-[
-    {
-        "comment": "",
-        "date": "2019-03-21 11:58:47.526299",
-        "id": 71,
-        "is_inhouse_posting": false,
-        "resume": "",
-        "status": "asdasdasd",
-        "user_id": "potato"
     }
 ]
 ```
