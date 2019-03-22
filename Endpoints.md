@@ -16,6 +16,7 @@ Returns applications by `USER ID`
 [
     {
         "application_id": 71,
+        "comment": "",
         "company": "345",
         "date": "2019-03-21 11:58:47.526299",
         "date_posted": "",
@@ -51,11 +52,13 @@ Same as the previous, just queried differently!
 #### Body
 - `job_id`: ID of the job the user is applying to
 - `resume`: Handy tool for applying to jobs
+- `comment`: Comment associated with your application
 #### Sample Response
 This returns all applications, regardless of internal or external.
 ```
 [
     {
+        "comment": "",
         "date": "2019-03-21 13:06:54.830240",
         "id": 73,
         "is_inhouse_posting": true,
@@ -74,6 +77,7 @@ This returns all applications, regardless of internal or external.
 ```
 [
     {
+        "comment": "",
         "date": "2019-03-21 13:06:54.830240",
         "id": 73,
         "is_inhouse_posting": true,
@@ -100,6 +104,7 @@ This returns all applications, regardless of internal or external.
 #### Body
 - `url`: URL of the external posting
 - `position`: Job position of the external posting
+- `comment`: Comment related to the tracked application
 - `company`: Company where job takes place
 - `resume`: Handy tool for applying to jobs
 - `date_posted`: When the application was posted
@@ -109,12 +114,13 @@ This returns all applications, regardless of internal or external.
 ```
 [
     {
-        "date": "2019-03-21 11:58:47.526299",
-        "id": 71,
+        "comment": "",
+        "date": "2019-03-21 23:10:15.739623",
+        "id": 36,
         "is_inhouse_posting": false,
         "resume": "",
         "status": "Applied",
-        "user_id": "potato"
+        "user_id": "5c944a1c063dbc00179b0813"
     }
 ]
 ```
@@ -128,6 +134,7 @@ This returns all applications, regardless of internal or external.
 ```
 [
     {
+        "comment": "",
         "date": "2019-03-21 11:58:47.526299",
         "id": 71,
         "is_inhouse_posting": false,
