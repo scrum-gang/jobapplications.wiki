@@ -30,7 +30,6 @@ Returns applications by `USER ID`
     }
 ]
 ```
-
 ### `GET` to `/applications/user/<application_type>`
 Returns applications by `USER ID` and `APPLICATION TYPE` ("internal" or "external")
 #### Sample Response
@@ -85,6 +84,16 @@ Note that this call will fail if your application ID is for an `inhouse posting`
     }
 ]
 ```
+## Withdraw
+## `DELETE` to `/withdraw`:
+### Body
+- `id`: Job application ID
+### Sample Response
+```
+{
+    "status": "success"
+}
+```
 # Inhouse Applications
 ## Apply
 ### `POST` to `/apply/internal/`:
@@ -106,16 +115,6 @@ This returns all applications, regardless of internal or external.
         "user_id": "potato"
     }
 ]
-```
-## Withdraw
-## `DELETE` to `/withdraw/internal`:
-### Body
-- `id`: Job application ID
-### Sample Response
-```
-{
-    "status": "success"
-}
 ```
 
 # External Applications
@@ -143,18 +142,6 @@ This returns all applications, regardless of internal or external.
         "user_id": "5c944a1c063dbc00179b0813"
     }
 ]
-```
-
-## Withdraw
-### `DELETE` to `/withdraw/external`
-#### Body
-- `id`: Job application ID
-
-#### Sample Response
-```
-{
-    "status": "success"
-}
 ```
 
 # Interview Questions
