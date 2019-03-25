@@ -47,7 +47,6 @@ Same as the previous, just queried differently!
 
 ## Update
 ### `PUT` to `/update/status`
-Note that this call will fail if your application ID is for an `inhouse posting` unless you are a **recruiter**.
 #### Body
 - `id`: Job application ID
 - `new_status`: New status of the job application
