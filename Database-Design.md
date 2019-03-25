@@ -1,33 +1,42 @@
-This is the preliminary design to the job application tracking microservice.
-
-It is subject to change during the implementation phase.
+Database design for Job Applications
 
 # Tables
 
 * Applications
 * Inhouse
 * External
+* InterviewQuestion
 
 # Columns
 
 ## Applications
-* `application_id` : integer, primary key, unique, mandatory
+* `id` : integer, primary key, unique, mandatory
 * `date` : date, mandatory
-* `user_id`: integer, mandatory, comes from auth microservice
-* `inhouse` : Boolean, true if it's an inhouse posting false if not
-* `status` : String, tracks the status of a given application. Can be modified by user for external postings but not for inhouse postings.
+* `user_id`: string, mandatory, comes from auth microservice
+* `is_inhouse_posting` : Boolean, true if it's an inhouse posting false if not
+* `status` : String, tracks the status of a given application. Can be modified by user for external postings but not 
+* `resume`: String, handy tool for applying to jobs
+* `comment`: String, Optional comment a user might add to his application
+
+for inhouse postings.
 * `resume`: String
 
 ## Inhouse
-* `unique_id` : primary key
-* `application_id` : foreign key from `Applications`
-* `job_id` : integer, mandatory, comes from inhouse postings microservice
+* `id` : Integer, primary key
+* `application_id` : Integer, foreign key from `Applications`
+* `job_id` : String, mandatory, comes from inhouse postings microservice
 
 ## External
-* `unique_id`: primary key
-* `application_id` : foreign key from `Applications`
+* `id`: Integer, primary key
+* `application_id` : Integer, foreign key from `Applications`
 * `url`: String, mandatory
 * `position`: String
 * `company`: String
-* `date_posted`: Datetime
-* `deadline`: Datetime
+* `date_posted`: String, but it's just a stringified datetime object
+* `deadline`: String, but it's just a stringified datetime object
+
+## InterviewQuestion
+* `id`: Integer, primary key
+* `application_id`: Integer, foreign key from `Applications`
+* `title`: String, title of the interview question
+* `question`: String, specific interview question
